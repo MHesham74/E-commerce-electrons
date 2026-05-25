@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Dashboard;
 
 use App\Http\Controllers\Controller;
 use App\Http\Requests\StoreProductRequest;
+use App\Http\Requests\UpdateProductRequest;
 use App\Models\Dashboard\Category;
 use App\Models\Dashboard\Image;
 use App\Models\Dashboard\Product;
@@ -83,7 +84,7 @@ class ProductController extends Controller
     /**
      * Update the specified resource in storage.
      */
-    public function update(StoreProductRequest $request, string $id)
+    public function update(UpdateProductRequest $request, string $id)
     {
 
 
