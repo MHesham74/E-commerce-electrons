@@ -5,7 +5,7 @@ namespace App\Http\Controllers\Dashboard;
 use App\Http\Controllers\Controller;
 use App\Http\Requests\StoreAdminRequest;
 use App\Models\Dashboard\Admin;
-use Illuminate\Http\Request;
+
 
 class AdminController extends Controller
 {
